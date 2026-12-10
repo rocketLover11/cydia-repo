@@ -1,0 +1,32 @@
+Package: iosvk-info
+Version: 1.0.2
+Architecture: iphoneos-arm
+Maintainer: Gideon Fisher
+Installed-Size: 112
+Depends: ldid, libiosvk
+Filename: debs/iosvk-info_1.0.2_iphoneos-arm.deb
+Size: 42028
+MD5sum: 75484e037b2f8f0016691ca39d6a4cb0
+SHA1: 124630147480b8a940fcd8aaf36823c7b34febe6
+SHA256: 5f2bad1b032b60d1a769301ce6471b658ad09fe675d059a4adef4050f3794e15
+Section: Utilities
+Priority: optional
+Description: An app for checking iOS-VK info
+Name: iOS-VK Info
+
+Package: libiosvk
+Version: 0.0.4
+Architecture: iphoneos-arm
+Maintainer: Gideon Fisher
+Installed-Size: 52
+Depends: ldid
+Filename: debs/libiosvk_0.0.4_iphoneos-arm.deb
+Size: 4290
+MD5sum: d7c36ba5099a44cc7e9ccb76ea72ed55
+SHA1: 1204635a613b9ab03100996f5501d81637678771
+SHA256: 94a85d3dcb4489ef1e1a5c256596f31f716479504000c312ff37e61b04dba511
+Section: Development
+Priority: optional
+Description: A library for using Vulkan on iOS using Metal
+Name: iOS-VK
+
