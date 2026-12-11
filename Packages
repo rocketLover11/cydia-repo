@@ -5,10 +5,10 @@ Maintainer: Gideon Fisher
 Installed-Size: 112
 Depends: ldid, libiosvk
 Filename: debs/iosvk-info_1.0.2_iphoneos-arm.deb
-Size: 42028
-MD5sum: 75484e037b2f8f0016691ca39d6a4cb0
-SHA1: 124630147480b8a940fcd8aaf36823c7b34febe6
-SHA256: 5f2bad1b032b60d1a769301ce6471b658ad09fe675d059a4adef4050f3794e15
+Size: 42010
+MD5sum: ea7add509cae8a15a363c6fc1e044019
+SHA1: b8aac021b3ae153c74c49a28fde90c167d31ba70
+SHA256: 034ae1f5a9b7f6eae8986a1264918eac026af9eb32ca186d3101525685531236
 Section: Utilities
 Priority: optional
 Description: An app for checking iOS-VK info
@@ -25,6 +25,22 @@ Size: 4290
 MD5sum: d7c36ba5099a44cc7e9ccb76ea72ed55
 SHA1: 1204635a613b9ab03100996f5501d81637678771
 SHA256: 94a85d3dcb4489ef1e1a5c256596f31f716479504000c312ff37e61b04dba511
+Section: Development
+Priority: optional
+Description: A library for using Vulkan on iOS using Metal
+Name: iOS-VK
+
+Package: libiosvk
+Version: 0.0.5
+Architecture: iphoneos-arm
+Maintainer: Gideon Fisher
+Installed-Size: 54
+Depends: ldid
+Filename: debs/libiosvk_0.0.5_iphoneos-arm.deb
+Size: 5780
+MD5sum: 45ed7447fd36d36b7129945c87e8cc8c
+SHA1: 04f9cb674a39831d18727c8b33c139563fc7e9ed
+SHA256: 4db69c409f19a1fbe3866f1a2568553a02830a7f8ee7eb00bf601aa70c50ebb3
 Section: Development
 Priority: optional
 Description: A library for using Vulkan on iOS using Metal
